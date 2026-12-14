@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>作業時間観測 v2</title>
+<title>作業時間観測</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -649,7 +649,7 @@ const parseText=txt=>{txt=txt.replace(/^﻿/,'');const lines=txt.split(/\r?\n/).
     for(let i=0;i<l.length;i++){const ch=l[i];if(q){if(ch==='"'){if(l[i+1]==='"'){cur+='"';i++}else q=false}else cur+=ch}else if(ch==='"')q=true;else if(ch===','){out.push(cur);cur=''}else cur+=ch}
     out.push(cur);return out})};
 
-/* ================= 画面（v2） ================= */
+/* ================= 画面 ================= */
 const COLORS=['#0b5d63','#2f6db3','#7a4fb5','#b0477a','#5e7d1f','#9a6a12','#3d8b8b','#6b5b4b','#1f7a4d','#8a3d2e'];
 const colorOf=tid=>{const i=S?S.tasks.findIndex(t=>t.id===tid):-1;return i<0?'#777':COLORS[i%COLORS.length]};
 let toastT;
